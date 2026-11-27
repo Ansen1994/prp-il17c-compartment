@@ -35,8 +35,22 @@ a file is missing.
 
 ## Reproducing the manuscript
 
-Environment: R 4.4.2 with limma 3.62, WGCNA 1.74, GSVA 2.0, rhdf5 2.44, fgsea,
-msigdbr, clusterProfiler; Python 3 for the two E-utilities scripts.
+Environment: R 4.4.2 with limma 3.62.2, WGCNA 1.74, GSVA 2.0.7, rhdf5 2.50.2,
+fgsea 1.32.2, msigdbr 24.1.0, decoupleR 2.12, dorothea 1.18, nnls 1.6, lme4 1.1.36
+and matrixStats 1.5; Python 3 for the two E-utilities scripts.
+
+`sessionInfo()` is in `sessionInfo.txt`, and the exact version of **every** installed
+package (587 rows) is in `package_versions.tsv`. We do not ship an `renv.lock`: the
+analysis was never renv-managed, and a manifest of the actual library is a more honest
+description of what produced the numbers than a lock file reconstructed afterwards.
+
+## Intermediate results are included
+
+`results/tables/` contains the intermediate outputs, not only the tables quoted in the
+manuscript: the differential-expression results per contrast, program scores per sample,
+module assignments, spatial region scores and every summary table behind the figures.
+No analysis needs to be re-run to obtain any number reported in the paper; running the
+code reproduces them, and `scripts/119_verify_v2_numbers.R` checks them against the text.
 
 Scripts are numbered and each writes its own output into `results/tables/` and
 `results/figures/`. The main sequence is:
@@ -74,7 +88,8 @@ project workspace for the audit trail.
 
 ## Licence
 
-- Code (`code/`, `config.yml`): MIT (see `LICENSE`).
+- Code (`code/`, `config.yml`): MIT (see `LICENSE`); the same MIT terms are declared
+  in `.zenodo.json`, and derived tables and figures are released under CC BY 4.0.
 - Derived tables and figures (`results/`, `figures/`): CC BY 4.0.
 
 ## Citation
