@@ -94,6 +94,4 @@ project workspace for the audit trail.
 
 ## Citation
 
-If you use this code, please cite the manuscript above. A DOI for this
-repository is minted via Zenodo; the DOI is also given in the manuscript's
-"Code and data availability" statement.
+If you use this code, please cite the manuscript above. This release is archived at https://doi.org/10.5281/zenodo.24595999 (concept DOI: 10.5281/zenodo.24595998), and the same DOI is given in the manuscript's "Code and data availability" statement.
