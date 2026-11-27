@@ -69,7 +69,7 @@ Scripts are numbered and each writes its own output into `results/tables/` and
 | `112`, `117`, `123` | figure assembly (main figures) |
 | `116` | cell-composition adjustment |
 | `118` | permutation test of ligand selectivity |
-| `119` | 69 assertions checking every number in the text against the result tables |
+| `119` | 100 assertions checking every number in the text against the result tables |
 | `125`, `127`, `128` | IL17C-high/low endotype, external checks, transcription-factor sets |
 | `126` | compartment-weighted drug-coverage model |
 | `130`, `131` | PLOS-format manuscript build and Vancouver reference reformatting |
