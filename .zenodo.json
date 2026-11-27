@@ -1,0 +1,25 @@
+{
+  "title": "Code and derived data for: IL-17C, not IL-17A/F, is the predominant epidermis-restricted IL-17 ligand in pityriasis rubra pilaris",
+  "description": "Analysis code (R 4.4.2), derived result tables and figure sources for a compartment-resolved re-analysis of three pityriasis rubra pilaris cohorts and a cross-disease spatial atlas. The repository includes scripts/119_verify_v2_numbers.R, which re-reads every result table and asserts every number quoted in the manuscript. Raw data are not redistributed; GEO accessions are listed in README.md.",
+  "creators": [
+    {
+      "name": "Zhang, Huiyu"
+    },
+    {
+      "name": "Shi, Dongmei",
+      "orcid": "0000-0002-0886-4191"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "pityriasis rubra pilaris",
+    "IL-17C",
+    "IL-17A",
+    "transcriptomics",
+    "spatial transcriptomics",
+    "compartment"
+  ],
+  "notes": "Derived tables and figures are released under CC BY 4.0; code under the MIT licence (see LICENSE)."
+}

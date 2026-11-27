@@ -1,0 +1,6 @@
+"celltype","pct_psoriasis","n_psoriasis","pct_control","n_control","OR","p","padj"
+"KC_basal",0,1020,0,1268,0,1,1
+"KC_cycling",0,996,0,213,0,1,1
+"KC_granular",0,127,0,180,0,1,1
+"KC_spinous",0,107,0,2013,0,1,1
+"KC_stress",0.0659630606860158,1516,0,60,Inf,1,1

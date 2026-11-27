@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived tables, please cite the manuscript below."
+title: "Code and derived data for: IL-17C, not IL-17A/F, is the epidermis-restricted IL-17 driver in pityriasis rubra pilaris"
+authors:
+  - family-names: Zhang
+    given-names: Huiyu
+  - family-names: Shi
+    given-names: Dongmei
+    orcid: "https://orcid.org/0000-0002-0886-4191"
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT

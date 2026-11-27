@@ -1,0 +1,13 @@
+# 原始数据不入库（从 GEO 下载，见 README）
+data/
+# R / 系统产物
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.DS_Store
+# 大文件
+*.h5
+*.tar
+*.gz

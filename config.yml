@@ -1,0 +1,31 @@
+# =============================================================================
+# HS 项目配置 — 化脓性汗腺炎：分子内型 → 生物制剂应答
+# =============================================================================
+project:
+  name: "Hidradenitis suppurativa endotypes and biologic response"
+  seed: 20261112
+
+data:
+  # 共享数据目录（沿用 derm-bioinfo 已下载的数据，避免重复下载 40 MB）
+  geo_dir: "../derm-bioinfo/data/geo"
+  # 发现集：HS vs 健康（43 HS + 20 对照，皮肤）
+  discovery: "GSE154773"
+  # 治疗集 1：阿达木单抗（anti-TNF），responder YES/NO
+  treatment_tnf: "GSE213761"
+  # 治疗集 2：布罗达鲁单抗（anti-IL-17RA），基线 → 12 周
+  treatment_il17: "GSE189266"
+  # 皮损类型集：引流隧道 vs 非引流隧道 + 健康对照
+  lesion_types: "GSE315442"
+  # 病种对照：特应性皮炎 + 银屑病（用于检验 HS 特异性）
+  disease_control: "GSE306437"
+
+de:
+  padj_cut: 0.05
+  lfc_cut: 1
+
+wgcna:
+  n_genes: 2500
+  min_module_size: 30
+  merge_cut: 0.25
+  power_auto: false
+  power: 3

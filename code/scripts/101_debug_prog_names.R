@@ -1,0 +1,10 @@
+a <- utils::read.csv("results/tables/prp/program_PRP_vs_control_epidermis.csv",
+                     stringsAsFactors = FALSE)
+b <- utils::read.csv("results/tables/prp/GSE209981_programs.csv", stringsAsFactors = FALSE)
+cat("主队列表皮 program（", nrow(a), "）:\n", sep = "")
+print(a[["program"]])
+cat("\nGSE209981 program（", nrow(b), "）:\n", sep = "")
+print(b[["program"]])
+cat("\n交集:", length(intersect(a[["program"]], b[["program"]])), "\n")
+cat("仅主队列:", paste(setdiff(a[["program"]], b[["program"]]), collapse = ", "), "\n")
+cat("仅验证队列:", paste(setdiff(b[["program"]], a[["program"]]), collapse = ", "), "\n")

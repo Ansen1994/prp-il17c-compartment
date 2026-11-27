@@ -1,0 +1,46 @@
+R version 4.4.2 (2024-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+
+
+## 关键分析包版本
+
+limma          3.62.2
+WGCNA          1.74
+GSVA           2.0.7
+fgsea          1.32.2
+msigdbr        24.1.0
+rhdf5          2.50.2
+lme4           1.1.36
+matrixStats    1.5.0
+nnls           1.6
+decoupleR      2.12.0
+dorothea       1.18.0
+MuSiC          1.0.0
+EpiDISH        2.22.0
+Biobase        2.66.0
+ggplot2        4.0.3
+patchwork      1.3.0
+dplyr          1.2.1
+tidyr          1.3.2
+openxlsx       4.2.8.1
+yaml           2.3.10

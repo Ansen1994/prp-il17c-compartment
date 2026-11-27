@@ -1,0 +1,16 @@
+source("R/utils.R"); source("R/hs_data.R")
+suppressPackageStartupMessages(library(yaml))
+cfg <- yaml::read_yaml("config/config.yml", eval.expr = FALSE)
+cfg$project$root <- normalizePath(".", winslash = "/")
+
+x <- load_hs_tnf(cfg)
+m <- x$meta
+cat("\n=== 每个患者的样本构成 ===\n")
+print(table(m$subject, m$visit))
+cat("\n=== 每个患者的 site ===\n")
+print(table(m$subject, m$site))
+cat("\n=== 每个患者的 responder ===\n")
+print(table(m$subject, m$responder))
+cat("\n=== 患者数:", length(unique(m$subject)), " 样本数:", nrow(m), " ===\n")
+cat("\n=== title 示例 ===\n")
+print(utils::head(m[, c("title", "visit", "site", "responder", "subject")], 8))

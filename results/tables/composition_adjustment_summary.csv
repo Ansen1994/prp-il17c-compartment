@@ -1,0 +1,9 @@
+"analysis","value","p"
+"IL17C~KC score (epidermis)",0.213186813186813,0.464302820039744
+"IL17C~KC score (dermis)",0.591146805332267,0.0554526120699673
+"IL17C~CCL20 raw (epidermis)",0.982417582417582,4.10718304164199e-10
+"IL17C~CCL20 partial |KC,T (epidermis)",0.876923076923077,3.82969810544995e-05
+"IL17C compartment coef (unadjusted)",2.05740356837234,0.000284436211199279
+"IL17C compartment coef (adjusted)",-1.16335863409175,0.453092197271815
+"CCL20 compartment coef (unadjusted)",NA,NA
+"CCL20 compartment coef (adjusted)",NA,NA
