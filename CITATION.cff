@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or the derived tables, please cite the manuscript below."
-title: "Code and derived data for: IL-17C, not IL-17A/F, is the predominant epidermis-restricted IL-17 ligand in pityriasis rubra pilaris"
+title: "Code and derived data for: IL-17C, not IL-17A/F, is the predominant epidermis-restricted IL-17 ligand in pityriasis rubra pilaris: a compartment-resolved re-analysis of three PRP cohorts and a cross-disease spatial atlas"
 authors:
   - family-names: Zhang
     given-names: Huiyu

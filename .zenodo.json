@@ -1,5 +1,5 @@
 {
-  "title": "Code and derived data for: IL-17C, not IL-17A/F, is the predominant epidermis-restricted IL-17 ligand in pityriasis rubra pilaris",
+  "title": "Code and derived data for: IL-17C, not IL-17A/F, is the predominant epidermis-restricted IL-17 ligand in pityriasis rubra pilaris: a compartment-resolved re-analysis of three PRP cohorts and a cross-disease spatial atlas",
   "description": "Analysis code (R 4.4.2), derived result tables and figure sources for a compartment-resolved re-analysis of three pityriasis rubra pilaris cohorts and a cross-disease spatial atlas. The repository includes scripts/119_verify_v2_numbers.R, which re-reads every result table and asserts every number quoted in the manuscript. Raw data are not redistributed; GEO accessions are listed in README.md.",
   "creators": [
     {
