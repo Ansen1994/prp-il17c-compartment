@@ -94,4 +94,4 @@ project workspace for the audit trail.
 
 ## Citation
 
-If you use this code, please cite the manuscript above. This release is archived at https://doi.org/10.5281/zenodo.24595999 (concept DOI: 10.5281/zenodo.24595998), and the same DOI is given in the manuscript's "Code and data availability" statement.
+If you use this code, please cite the manuscript above. All versions are archived on Zenodo under the concept DOI **10.5281/zenodo.24595998** (https://doi.org/10.5281/zenodo.24595998), which always resolves to the newest release; cite the version DOI of the exact release you used if you need a frozen snapshot. The manuscript's "Code and data availability" statement gives the version DOI of the release that produced its numbers.
