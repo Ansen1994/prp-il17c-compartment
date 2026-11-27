@@ -7,6 +7,6 @@ authors:
   - family-names: Shi
     given-names: Dongmei
     orcid: "https://orcid.org/0000-0002-0886-4191"
-version: 1.0.2
-date-released: 2026-11-27
+version: 1.0.5
+date-released: 2026-11-28
 license: MIT
