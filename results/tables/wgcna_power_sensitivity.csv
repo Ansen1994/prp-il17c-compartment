@@ -1,0 +1,7 @@
+"compartment","power","top_module","rho_disease","n_genes","jaccard_vs_power20","same_direction"
+"Epidermis",15,"MEblue",0.866025403784439,603,0,FALSE
+"Epidermis",20,"MEbrown",-0.866025403784439,398,1,TRUE
+"Epidermis",25,"MEblue",0.866025403784439,552,0,FALSE
+"Dermis",15,"MEblack",-0.860456050815273,134,0.705,TRUE
+"Dermis",20,"MEpink",-0.860456050815273,115,1,TRUE
+"Dermis",25,"MEblack",-0.860456050815273,117,0.785,TRUE
